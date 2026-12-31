@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Optimax
+GenericName=Game Performance Optimizer
+Comment=Detect your games and apply reversible performance presets for KDE Plasma
+Exec=optimax
+Icon=optimax
+Terminal=false
+Categories=Game;
+Keywords=gaming;game;optimizer;performance;proton;mangohud;gamemode;gamescope;fps;
+StartupNotify=true
+StartupWMClass=optimax
+X-KDE-StartupNotify=true
