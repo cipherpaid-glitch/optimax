@@ -10,6 +10,23 @@ Optimax detects the games you actually own, shows them in one library, and lets 
 
 ![Optimax](assets/icon.svg)
 
+## Screenshots
+
+| Library | Performance Presets |
+| :---: | :---: |
+| ![Library page](docs/screenshots/library.png) | ![Performance Presets page](docs/screenshots/presets.png) |
+| **Library** — detected games with cover art, launcher badges and one-click Optimize | **Performance Presets** — Competitive, Balanced and Cinematic presets per game |
+
+| Proton & Shaders | Live Monitor |
+| :---: | :---: |
+| ![Proton & Shaders page](docs/screenshots/proton.png) | ![Live Monitor page](docs/screenshots/monitor.png) |
+| **Proton & Shaders** — Proton runtimes, GE-Proton update check and reversible shader caches | **Live Monitor** — live CPU, GPU, RAM and MangoHud FPS/frametime graphs |
+
+| System |
+| :---: |
+| ![System page](docs/screenshots/system.png) |
+| **System** — detected hardware, display/session info, warnings and reversible tweaks |
+
 ## Features
 
 ### Library
